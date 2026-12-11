@@ -5889,6 +5889,45 @@ entries:
           - UPDATE
           - DELETE
     apiVersion: v1
+    appVersion: 1.7.0
+    created: "2026-12-11T13:07:00.56275206Z"
+    description: A policy that evaluates CEL expressions
+    digest: 37a4eb454657e93ad85b9b9724f7dbb2d50a50bf53d6e63c1532d13e1fbd393d
+    home: https://github.com/kubewarden/policies
+    keywords:
+    - compliance
+    - CEL
+    - ValidatingAdmissionPolicy
+    - Common Expression Language
+    name: cel-policy
+    sources:
+    - ghcr.io/kubewarden/policies/cel-policy:v1.7.0
+    urls:
+    - https://github.com/kubewarden/policy-catalog/releases/download/cel-policy-1.7.0/cel-policy-1.7.0.tgz
+    version: 1.7.0
+  - annotations:
+      artifacthub.io/repository: kubewarden-policy-library
+      catalog.cattle.io/hidden: "true"
+      catalog.cattle.io/type: kubewarden-policy
+      catalog.cattle.io/ui-component: kubewarden
+      kubewarden/contextAwareResources: |
+        - apiVersion: v1
+          kind: Namespace
+      kubewarden/displayName: CEL Policy
+      kubewarden/mutation: "false"
+      kubewarden/resources: Any
+      kubewarden/rules: |
+        - apiGroups:
+          - ''
+          apiVersions:
+          - v1
+          resources:
+          - '*'
+          operations:
+          - CREATE
+          - UPDATE
+          - DELETE
+    apiVersion: v1
     appVersion: 1.6.6
     created: "2026-11-12T18:31:01.442612919Z"
     description: A policy that evaluates CEL expressions
@@ -59211,4 +59250,4 @@ entries:
     urls:
     - https://github.com/kubewarden/policy-catalog/releases/download/volumes-psp-0.1.11/volumes-psp-0.1.11.tgz
     version: 0.1.11
-generated: "2026-11-12T18:43:21.270675128Z"
+generated: "2026-12-11T13:07:00.563704277Z"
