@@ -37,11 +37,11 @@ annotations:
       operations:
       - CREATE
       - UPDATE
-appVersion: 1.0.6
+appVersion: 1.0.7
 description: "This Policy prohibits images with certain image names from being deployed
   by specifying a list of unapproved names. \n"
 home: https://github.com/kubewarden/policies
 name: containers-block-specific-image-names
 sources:
-- ghcr.io/kubewarden/policies/containers-block-specific-image-names:v1.0.6
-version: 1.0.6
+- ghcr.io/kubewarden/policies/containers-block-specific-image-names:v1.0.7
+version: 1.0.7
