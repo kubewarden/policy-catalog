@@ -19,7 +19,7 @@ annotations:
       operations:
       - CREATE
       - UPDATE
-appVersion: 1.0.15
+appVersion: 1.0.16
 description: Requires all Ingress rule hosts to be unique
 home: https://github.com/kubewarden/policies
 keywords:
@@ -27,5 +27,5 @@ keywords:
 - kubewarden
 name: ingress-unique-host
 sources:
-- ghcr.io/kubewarden/policies/unique-ingress-policy:v1.0.15
-version: 1.0.15
+- ghcr.io/kubewarden/policies/unique-ingress-policy:v1.0.16
+version: 1.0.16
