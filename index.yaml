@@ -33587,6 +33587,40 @@ entries:
           - CREATE
           - UPDATE
     apiVersion: v1
+    appVersion: 0.1.15
+    created: "2026-12-15T00:42:55.853827213Z"
+    description: An experimental Kubewarden policy that runs Kyverno policies
+    digest: dffe3172f5b6f3b61a94af3a4cf7451876e2c259daf864fe8e12f20f82266f82
+    home: https://github.com/kubewarden/policies
+    keywords:
+    - psp
+    - container
+    - runtime
+    name: kyverno-dsl
+    sources:
+    - ghcr.io/kubewarden/policies/kyverno-dsl:v0.1.15
+    urls:
+    - https://github.com/kubewarden/policy-catalog/releases/download/kyverno-dsl-0.1.15/kyverno-dsl-0.1.15.tgz
+    version: 0.1.15
+  - annotations:
+      artifacthub.io/repository: kubewarden-policy-library
+      catalog.cattle.io/hidden: "true"
+      catalog.cattle.io/type: kubewarden-policy
+      catalog.cattle.io/ui-component: kubewarden
+      kubewarden/displayName: Kyverno DSL policy
+      kubewarden/mutation: "false"
+      kubewarden/resources: Pod
+      kubewarden/rules: |
+        - apiGroups:
+          - ''
+          apiVersions:
+          - v1
+          resources:
+          - pods
+          operations:
+          - CREATE
+          - UPDATE
+    apiVersion: v1
     appVersion: 0.1.14
     created: "2026-11-12T18:33:20.135127957Z"
     description: An experimental Kubewarden policy that runs Kyverno policies
@@ -63890,4 +63924,4 @@ entries:
     urls:
     - https://github.com/kubewarden/policy-catalog/releases/download/volumes-psp-0.1.11/volumes-psp-0.1.11.tgz
     version: 0.1.11
-generated: "2026-12-15T00:42:40.962880045Z"
+generated: "2026-12-15T00:42:55.855163976Z"
