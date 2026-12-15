@@ -21829,6 +21829,38 @@ entries:
           - CREATE
           - UPDATE
     apiVersion: v1
+    appVersion: 1.0.8
+    created: "2026-12-15T00:37:19.951040592Z"
+    description: HelmRelease maxHistory cannot exceed the specified value.
+    digest: 9a11cc78a135c50c612868e8463f6593cc5851c6eb40decf26f9a6a761ada50d
+    home: https://github.com/kubewarden/policies
+    keywords:
+    - flux
+    name: helm-release-max-history
+    sources:
+    - ghcr.io/kubewarden/policies/helm-release-max-history:v1.0.8
+    urls:
+    - https://github.com/kubewarden/policy-catalog/releases/download/helm-release-max-history-1.0.8/helm-release-max-history-1.0.8.tgz
+    version: 1.0.8
+  - annotations:
+      artifacthub.io/repository: kubewarden-policy-library
+      catalog.cattle.io/hidden: "true"
+      catalog.cattle.io/type: kubewarden-policy
+      catalog.cattle.io/ui-component: kubewarden
+      kubewarden/displayName: Helm Release Max History
+      kubewarden/mutation: "false"
+      kubewarden/resources: HelmRelease
+      kubewarden/rules: |
+        - apiGroups:
+          - helm.toolkit.fluxcd.io
+          apiVersions:
+          - v2
+          resources:
+          - helmreleases
+          operations:
+          - CREATE
+          - UPDATE
+    apiVersion: v1
     appVersion: 1.0.7
     created: "2026-11-12T18:25:36.989316991Z"
     description: HelmRelease maxHistory cannot exceed the specified value.
@@ -22069,6 +22101,38 @@ entries:
           - CREATE
           - UPDATE
     apiVersion: v1
+    appVersion: 1.0.7
+    created: "2026-12-15T00:37:20.279020382Z"
+    description: HelmRelease storageNamespace and targetNamespace must match.
+    digest: c6b5aecd9bf1460fd45126b1a087266d381c6e2658be6034373603907c23b792
+    home: https://github.com/kubewarden/policies
+    keywords:
+    - flux
+    name: helm-release-namespace-match
+    sources:
+    - ghcr.io/kubewarden/policies/helm-release-namespace-match:v1.0.7
+    urls:
+    - https://github.com/kubewarden/policy-catalog/releases/download/helm-release-namespace-match-1.0.7/helm-release-namespace-match-1.0.7.tgz
+    version: 1.0.7
+  - annotations:
+      artifacthub.io/repository: kubewarden-policy-library
+      catalog.cattle.io/hidden: "true"
+      catalog.cattle.io/type: kubewarden-policy
+      catalog.cattle.io/ui-component: kubewarden
+      kubewarden/displayName: Helm Release Namespace Match
+      kubewarden/mutation: "false"
+      kubewarden/resources: HelmRelease
+      kubewarden/rules: |
+        - apiGroups:
+          - helm.toolkit.fluxcd.io
+          apiVersions:
+          - v2
+          resources:
+          - helmreleases
+          operations:
+          - CREATE
+          - UPDATE
+    apiVersion: v1
     appVersion: 1.0.6
     created: "2026-11-12T18:25:37.204886253Z"
     description: HelmRelease storageNamespace and targetNamespace must match.
@@ -22290,6 +22354,38 @@ entries:
     - https://github.com/kubewarden/policy-catalog/releases/download/helm-release-namespace-match-1.0.0/helm-release-namespace-match-1.0.0.tgz
     version: 1.0.0
   helm-release-post-renderer:
+  - annotations:
+      artifacthub.io/repository: kubewarden-policy-library
+      catalog.cattle.io/hidden: "true"
+      catalog.cattle.io/type: kubewarden-policy
+      catalog.cattle.io/ui-component: kubewarden
+      kubewarden/displayName: Helm Release Post Renderer
+      kubewarden/mutation: "false"
+      kubewarden/resources: HelmRelease
+      kubewarden/rules: |
+        - apiGroups:
+          - helm.toolkit.fluxcd.io
+          apiVersions:
+          - v2
+          resources:
+          - helmreleases
+          operations:
+          - CREATE
+          - UPDATE
+    apiVersion: v1
+    appVersion: 1.0.7
+    created: "2026-12-15T00:37:20.530246863Z"
+    description: HelmRelease must not have post-renderers enabled.
+    digest: 6fea538a59654fc74563ebda14740dc35923eb17d5159f24fb6cc29cc392417c
+    home: https://github.com/kubewarden/policies
+    keywords:
+    - flux
+    name: helm-release-post-renderer
+    sources:
+    - ghcr.io/kubewarden/policies/helm-release-post-renderer:v1.0.7
+    urls:
+    - https://github.com/kubewarden/policy-catalog/releases/download/helm-release-post-renderer-1.0.7/helm-release-post-renderer-1.0.7.tgz
+    version: 1.0.7
   - annotations:
       artifacthub.io/repository: kubewarden-policy-library
       catalog.cattle.io/hidden: "true"
@@ -22761,6 +22857,38 @@ entries:
           - CREATE
           - UPDATE
     apiVersion: v1
+    appVersion: 1.0.7
+    created: "2026-12-15T00:37:20.737413434Z"
+    description: The rollback feature of a HelmRelease should be disabled.
+    digest: 2ee57eb588107dfa03a899cf7806c373dd14681b05d481cd526eee25424658ad
+    home: https://github.com/kubewarden/policies
+    keywords:
+    - flux
+    name: helm-release-rollback
+    sources:
+    - ghcr.io/kubewarden/policies/helm-release-rollback:v1.0.7
+    urls:
+    - https://github.com/kubewarden/policy-catalog/releases/download/helm-release-rollback-1.0.7/helm-release-rollback-1.0.7.tgz
+    version: 1.0.7
+  - annotations:
+      artifacthub.io/repository: kubewarden-policy-library
+      catalog.cattle.io/hidden: "true"
+      catalog.cattle.io/type: kubewarden-policy
+      catalog.cattle.io/ui-component: kubewarden
+      kubewarden/displayName: Helm Release Rollback Should Be Disabled
+      kubewarden/mutation: "false"
+      kubewarden/resources: HelmRelease
+      kubewarden/rules: |
+        - apiGroups:
+          - helm.toolkit.fluxcd.io
+          apiVersions:
+          - v2
+          resources:
+          - helmreleases
+          operations:
+          - CREATE
+          - UPDATE
+    apiVersion: v1
     appVersion: 1.0.6
     created: "2026-11-12T18:25:56.739192773Z"
     description: The rollback feature of a HelmRelease should be disabled.
@@ -23001,6 +23129,38 @@ entries:
           - CREATE
           - UPDATE
     apiVersion: v1
+    appVersion: 1.0.7
+    created: "2026-12-15T00:37:21.0014212Z"
+    description: HelmRelease serviceAccountName must contain a value from parameters.service_account_names
+    digest: 6de05f88c9d71d177c256592fc09de1332491c8ee5d5b922912064abc41cb687
+    home: https://github.com/kubewarden/policies
+    keywords:
+    - flux
+    name: helm-release-service-account-name
+    sources:
+    - ghcr.io/kubewarden/policies/helm-release-service-account-name:v1.0.7
+    urls:
+    - https://github.com/kubewarden/policy-catalog/releases/download/helm-release-service-account-name-1.0.7/helm-release-service-account-name-1.0.7.tgz
+    version: 1.0.7
+  - annotations:
+      artifacthub.io/repository: kubewarden-policy-library
+      catalog.cattle.io/hidden: "true"
+      catalog.cattle.io/type: kubewarden-policy
+      catalog.cattle.io/ui-component: kubewarden
+      kubewarden/displayName: Helm Release Service Account Name
+      kubewarden/mutation: "false"
+      kubewarden/resources: HelmRelease
+      kubewarden/rules: |
+        - apiGroups:
+          - helm.toolkit.fluxcd.io
+          apiVersions:
+          - v2
+          resources:
+          - helmreleases
+          operations:
+          - CREATE
+          - UPDATE
+    apiVersion: v1
     appVersion: 1.0.6
     created: "2026-11-12T18:25:56.881023172Z"
     description: HelmRelease serviceAccountName must contain a value from parameters.service_account_names
@@ -23187,6 +23347,38 @@ entries:
     - https://github.com/kubewarden/policy-catalog/releases/download/helm-release-service-account-name-1.0.0/helm-release-service-account-name-1.0.0.tgz
     version: 1.0.0
   helm-release-storage-namespace:
+  - annotations:
+      artifacthub.io/repository: kubewarden-policy-library
+      catalog.cattle.io/hidden: "true"
+      catalog.cattle.io/type: kubewarden-policy
+      catalog.cattle.io/ui-component: kubewarden
+      kubewarden/displayName: Helm Release Storage Namespace
+      kubewarden/mutation: "false"
+      kubewarden/resources: HelmRelease
+      kubewarden/rules: |
+        - apiGroups:
+          - helm.toolkit.fluxcd.io
+          apiVersions:
+          - v2
+          resources:
+          - helmreleases
+          operations:
+          - CREATE
+          - UPDATE
+    apiVersion: v1
+    appVersion: 1.0.7
+    created: "2026-12-15T00:37:22.359609329Z"
+    description: HelmRelease storageNamespace must contain a value from storage_namespaces.
+    digest: abdf022c387f9fb754f46cfd965acb5dd679fd7de70078823e27b98e4ec26fa8
+    home: https://github.com/kubewarden/policies
+    keywords:
+    - flux
+    name: helm-release-storage-namespace
+    sources:
+    - ghcr.io/kubewarden/policies/helm-release-storage-namespace:v1.0.7
+    urls:
+    - https://github.com/kubewarden/policy-catalog/releases/download/helm-release-storage-namespace-1.0.7/helm-release-storage-namespace-1.0.7.tgz
+    version: 1.0.7
   - annotations:
       artifacthub.io/repository: kubewarden-policy-library
       catalog.cattle.io/hidden: "true"
@@ -60620,4 +60812,4 @@ entries:
     urls:
     - https://github.com/kubewarden/policy-catalog/releases/download/volumes-psp-0.1.11/volumes-psp-0.1.11.tgz
     version: 0.1.11
-generated: "2026-12-15T00:36:49.131377617Z"
+generated: "2026-12-15T00:37:22.360713934Z"
